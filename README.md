@@ -1,7 +1,9 @@
 # SmartElevatorControlSystemERD
 Smart Elevator Control System ERD | Multi-building elevator infrastructure platform with ride allocation, request tracking, maintenance logs, and analytics-ready database design
 # Smart Elevator Control System ERD
+
 https://app.eraser.io/workspace/KUCJo8e0p5x2XBhLqiG9?diagram=urSUww3GTgEQKxIH-a152
+
 A real-world **database design project** for a **Smart Elevator Control Platform** used in large commercial and residential buildings.
 
 This ERD is designed for a infrastructure technology company like **LiftGrid Systems**, which builds intelligent elevator control platforms for:
@@ -62,29 +64,20 @@ This is how smart elevator control systems works.
 ## Entities Included
 
 The ERD includes the following main entities:
-
-### Core Infrastructure
 - `Building`
 - `Floor`
 - `ElevatorShaft`
 - `Elevator`
 
-### Service Mapping
 - `ElevatorFloorService`
 
-### Dynamic Operations
 - `FloorRequest`
 - `RideAssignment`
 - `ElevatorStatusLog`
-
-### Historical Tracking
 - `RideLog`
 - `MaintenanceRecord`
 
----
-
 ## Key Features Supported
-
 ### Multiple Buildings
 One platform can manage multiple buildings.
 
@@ -93,8 +86,6 @@ Examples:
 - Delhi Airport Terminal
 - Pune Hospital Block
 
----
-
 ### Multiple Elevators per Building
 Each building contains multiple elevators.
 
@@ -102,8 +93,6 @@ Each elevator belongs to:
 
 - one building
 - one shaft
-
----
 
 ### Floor Request Tracking
 Tracks:
@@ -119,8 +108,6 @@ Examples:
 - assigned
 - completed
 
----
-
 ### Elevator Assignment
 Each request is assigned to one elevator.
 
@@ -129,8 +116,6 @@ This helps answer:
 - which elevator handled the request?
 - which requests are pending?
 - which elevator is most used?
-
----
 
 ### Ride Analytics
 Completed rides are stored in `RideLog`.
@@ -141,9 +126,7 @@ Used for:
 - busiest elevator
 - average trip time
 - performance reports
-
----
-
+- 
 ### Maintenance Tracking
 Maintenance is stored separately so history is preserved.
 
@@ -170,8 +153,6 @@ Examples:
 - shaft zone
 
 These values do not change frequently.
-
----
 
 ### Dynamic Operational Data
 Stored in:
